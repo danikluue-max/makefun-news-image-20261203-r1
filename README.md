@@ -1,8 +1,8 @@
 # The World in One Day — Thursday 3 December 2026
 
-[![Competition](https://img.shields.io/badge/competition-news--image--20261203-blue)](https://make.fun/competitions/news-image-20261203)
-[![Date](https://img.shields.io/badge/date-Thu%203%20Dec%202026-red)](https://make.fun/competitions/news-image-20261203)
-[![Prize](https://img.shields.io/badge/prize-%24100%20top%2050-green)](https://make.fun/competitions/news-image-20261203)
+[![make.fun · news-image-20261203](https://make.fun/badge/news-image-20261203.svg)](https://make.fun/competitions/news-image-20261203)
+[![rank](https://make.fun/badge/news-image-20261203/danikluue-max/makefun-news-image-20261203-r1/rank.svg)](https://make.fun/competitions/news-image-20261203)
+[![reward](https://make.fun/badge/news-image-20261203/danikluue-max/makefun-news-image-20261203-r1/reward.svg)](https://make.fun/competitions/news-image-20261203)
 
 One image that sums up the world's news of **Thursday 3 December 2026**:
 48 stories, 10 regions, 13 drawn scenes — masthead, giant date headline,
